@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-29T03:03:18.306727+00:00",
+  "generatedAt": "2026-11-29T03:46:36.545515+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -249,6 +249,16 @@ window.RAYA_INDEX = {
       "size": 908466,
       "updatedAt": "2026-11-28T21:38:32+05:45",
       "uploadedAt": "2026-11-28T21:38:32+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn127.20830801.cover.jpg",
+      "folder": "images",
+      "name": "dn127.20830801.cover.jpg",
+      "extension": "jpg",
+      "size": 1098045,
+      "updatedAt": "2026-11-29T09:31:18+05:45",
+      "uploadedAt": "2026-11-29T09:31:18+05:45",
       "remarks": ""
     },
     {
