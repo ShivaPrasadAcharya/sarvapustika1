@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-29T03:46:36.545515+00:00",
+  "generatedAt": "2026-11-29T04:34:43.993989+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -219,6 +219,66 @@ window.RAYA_INDEX = {
       "size": 527928,
       "updatedAt": "2026-11-28T11:35:43+05:45",
       "uploadedAt": "2026-11-28T11:35:43+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn119.20830717.raya.jpg",
+      "folder": "images",
+      "name": "dn119.20830717.raya.jpg",
+      "extension": "jpg",
+      "size": 805871,
+      "updatedAt": "2026-11-29T10:19:23+05:45",
+      "uploadedAt": "2026-11-29T10:19:23+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn121.20830717.raya.jpg",
+      "folder": "images",
+      "name": "dn121.20830717.raya.jpg",
+      "extension": "jpg",
+      "size": 1086200,
+      "updatedAt": "2026-11-29T10:19:23+05:45",
+      "uploadedAt": "2026-11-29T10:19:23+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn122.20830718.raya.jpg",
+      "folder": "images",
+      "name": "dn122.20830718.raya.jpg",
+      "extension": "jpg",
+      "size": 534009,
+      "updatedAt": "2026-11-29T10:19:23+05:45",
+      "uploadedAt": "2026-11-29T10:19:23+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn123.20830718.raya.jpg",
+      "folder": "images",
+      "name": "dn123.20830718.raya.jpg",
+      "extension": "jpg",
+      "size": 441505,
+      "updatedAt": "2026-11-29T10:19:23+05:45",
+      "uploadedAt": "2026-11-29T10:19:23+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn124.20830720.cover.jpg",
+      "folder": "images",
+      "name": "dn124.20830720.cover.jpg",
+      "extension": "jpg",
+      "size": 796100,
+      "updatedAt": "2026-11-29T10:19:23+05:45",
+      "uploadedAt": "2026-11-29T10:19:23+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn125.20830720.cover.jpg",
+      "folder": "images",
+      "name": "dn125.20830720.cover.jpg",
+      "extension": "jpg",
+      "size": 748966,
+      "updatedAt": "2026-11-29T10:19:23+05:45",
+      "uploadedAt": "2026-11-29T10:19:23+05:45",
       "remarks": ""
     },
     {
