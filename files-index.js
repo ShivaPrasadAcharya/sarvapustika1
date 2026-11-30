@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-30T05:08:09.320353+00:00",
+  "generatedAt": "2026-11-30T15:40:46.863051+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -112,13 +112,13 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
-      "path": "Files/docs/dn124.20830720 .लेनदेन. डिसमिस फैसला.doc",
+      "path": "Files/docs/dn124.20830720.लेनदेन. डिसमिस फैसला.doc",
       "folder": "docs",
-      "name": "dn124.20830720 .लेनदेन. डिसमिस फैसला.doc",
+      "name": "dn124.20830720.लेनदेन. डिसमिस फैसला.doc",
       "extension": "doc",
       "size": 33280,
-      "updatedAt": "2026-11-29T11:15:24+05:45",
-      "uploadedAt": "2026-11-29T11:15:24+05:45",
+      "updatedAt": "2026-11-30T21:25:27+05:45",
+      "uploadedAt": "2026-11-30T21:25:27+05:45",
       "remarks": ""
     },
     {
