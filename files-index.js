@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-29T19:37:09.043632+00:00",
+  "generatedAt": "2026-11-30T05:08:09.320353+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -229,6 +229,36 @@ window.RAYA_INDEX = {
       "size": 805871,
       "updatedAt": "2026-11-29T10:19:23+05:45",
       "uploadedAt": "2026-11-29T10:19:23+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn119.20830717.चेक अनादर.cover.jpg",
+      "folder": "images",
+      "name": "dn119.20830717.चेक अनादर.cover.jpg",
+      "extension": "jpg",
+      "size": 1136908,
+      "updatedAt": "2026-11-30T10:52:48+05:45",
+      "uploadedAt": "2026-11-30T10:52:48+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn120.20830717.लेनदेन.cover..jpg",
+      "folder": "images",
+      "name": "dn120.20830717.लेनदेन.cover..jpg",
+      "extension": "jpg",
+      "size": 963513,
+      "updatedAt": "2026-11-30T10:52:48+05:45",
+      "uploadedAt": "2026-11-30T10:52:48+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn121.20830717.cover.jpg",
+      "folder": "images",
+      "name": "dn121.20830717.cover.jpg",
+      "extension": "jpg",
+      "size": 1031013,
+      "updatedAt": "2026-11-30T10:52:48+05:45",
+      "uploadedAt": "2026-11-30T10:52:48+05:45",
       "remarks": ""
     },
     {
