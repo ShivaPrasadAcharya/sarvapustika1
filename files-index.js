@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-30T15:40:46.863051+00:00",
+  "generatedAt": "2026-11-30T15:58:31.272589+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -659,6 +659,16 @@ window.RAYA_INDEX = {
       "size": 605292,
       "updatedAt": "2026-11-28T15:20:42+05:45",
       "uploadedAt": "2026-11-28T15:20:42+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn144.20830814.बैकिङकसूर.दापु.cover.jpg",
+      "folder": "images",
+      "name": "dn144.20830814.बैकिङकसूर.दापु.cover.jpg",
+      "extension": "jpg",
+      "size": 817659,
+      "updatedAt": "2026-11-30T21:43:13+05:45",
+      "uploadedAt": "2026-11-30T21:43:13+05:45",
       "remarks": ""
     },
     {
