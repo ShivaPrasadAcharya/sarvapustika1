@@ -12,6 +12,16 @@
   <script src="assets/access.js" defer></script>
   <script src="files-index.js" defer></script>
   <script src="assets/app.js" defer></script>
+<style>
+    .catalogue-file-menus { display: flex; align-items: center; gap: .5rem; }
+    @media (max-width: 600px) {
+      .header:has(.catalogue-file-menus) {
+        height: auto; min-height: 86px; flex-wrap: wrap;
+        gap: .5rem; padding-top: .5rem; padding-bottom: .5rem;
+      }
+      .catalogue-file-menus { max-width: 100%; flex-wrap: wrap; }
+    }
+  </style>
 </head>
 <body>
   <section id="access-screen" class="access-screen" aria-label="Mobile verification">
@@ -70,7 +80,8 @@
   </defs></svg>
   <header class="header">
     <div class="brand"><span class="brand-mark"><svg><use href="#i-book"/></svg></span><div><h1>sarvapustika1</h1><p>File catalogue</p></div></div>
-    <select id="upload-folder" class="button primary"
+    <div class="catalogue-file-menus">
+      <select id="upload-folder" class="button primary"
         aria-label="Add files to a folder" title="Choose an upload folder"
         onchange="if (this.value) { window.open(this.value, '_blank', 'noopener,noreferrer'); this.selectedIndex = 0; }">
       <option value="">Add files</option>
@@ -82,6 +93,18 @@
       <option value="https://github.com/ShivaPrasadAcharya/sarvapustika1/upload/main/Files/spreadsheet">Files/spreadsheet</option>
       <option value="https://github.com/ShivaPrasadAcharya/sarvapustika1/upload/main/Files/video">Files/video</option>
     </select>
+      <select id="see-files" class="button primary" aria-label="See files in a GitHub folder"
+          title="Choose a folder to view on GitHub"
+          onchange="if (this.value) { window.open(this.value, '_blank', 'noopener,noreferrer'); this.selectedIndex = 0; }">
+        <option value="">See files</option>
+        <option value="https://github.com/ShivaPrasadAcharya/sarvapustika1/tree/main/Files/docs">Edit Document File</option>
+        <option value="https://github.com/ShivaPrasadAcharya/sarvapustika1/tree/main/Files/images">Edit Image File</option>
+        <option value="https://github.com/ShivaPrasadAcharya/sarvapustika1/tree/main/Files/pdf">Edit PDF File</option>
+        <option value="https://github.com/ShivaPrasadAcharya/sarvapustika1/tree/main/Files/powerpoints">Edit PowerPoint File</option>
+        <option value="https://github.com/ShivaPrasadAcharya/sarvapustika1/tree/main/Files/spreadsheet">Edit Spreadsheet File</option>
+        <option value="https://github.com/ShivaPrasadAcharya/sarvapustika1/tree/main/Files/video">Edit Video File</option>
+      </select>
+    </div>
   </header>
   <div class="workspace">
     <aside class="sidebar" aria-label="Filter by folder">
