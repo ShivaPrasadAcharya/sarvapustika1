@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-30T16:02:26.117324+00:00",
+  "generatedAt": "2026-12-02T12:19:15.862518+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1109,6 +1109,46 @@ window.RAYA_INDEX = {
       "size": 401684,
       "updatedAt": "2026-11-28T11:35:43+05:45",
       "uploadedAt": "2026-11-28T11:35:43+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn119.20830717.चेकअनादर.आदपु.fullfaishala.pdf",
+      "folder": "pdf",
+      "name": "dn119.20830717.चेकअनादर.आदपु.fullfaishala.pdf",
+      "extension": "pdf",
+      "size": 6596284,
+      "updatedAt": "2026-12-02T18:03:48+05:45",
+      "uploadedAt": "2026-12-02T18:03:48+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn119.20830717.तारेख गुजारेको.स्रेस्तेदारको आदेश सदर.pdf",
+      "folder": "pdf",
+      "name": "dn119.20830717.तारेख गुजारेको.स्रेस्तेदारको आदेश सदर.pdf",
+      "extension": "pdf",
+      "size": 1466605,
+      "updatedAt": "2026-12-02T18:03:48+05:45",
+      "uploadedAt": "2026-12-02T18:03:48+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn120.20830717.लेनदेन.आदपु.fullfaishala.pdf",
+      "folder": "pdf",
+      "name": "dn120.20830717.लेनदेन.आदपु.fullfaishala.pdf",
+      "extension": "pdf",
+      "size": 5522501,
+      "updatedAt": "2026-12-02T18:03:48+05:45",
+      "uploadedAt": "2026-12-02T18:03:48+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn121.20830717.कीर्ते.जालसाजी.दानपु. fullfaishala.pdf",
+      "folder": "pdf",
+      "name": "dn121.20830717.कीर्ते.जालसाजी.दानपु. fullfaishala.pdf",
+      "extension": "pdf",
+      "size": 4175331,
+      "updatedAt": "2026-12-02T18:03:48+05:45",
+      "uploadedAt": "2026-12-02T18:03:48+05:45",
       "remarks": ""
     },
     {
