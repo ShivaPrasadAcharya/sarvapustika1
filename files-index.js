@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-02T18:21:14.386338+00:00",
+  "generatedAt": "2026-12-02T18:41:01.215399+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -129,6 +129,16 @@ window.RAYA_INDEX = {
       "size": 41472,
       "updatedAt": "2026-11-28T11:47:56+05:45",
       "uploadedAt": "2026-11-28T11:47:56+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/dn140.20830810.सम्बन्ध बिच्छेद.v1.docx",
+      "folder": "docs",
+      "name": "dn140.20830810.सम्बन्ध बिच्छेद.v1.docx",
+      "extension": "docx",
+      "size": 27211,
+      "updatedAt": "2026-12-03T00:18:38+05:45",
+      "uploadedAt": "2026-12-03T00:18:38+05:45",
       "remarks": ""
     },
     {
