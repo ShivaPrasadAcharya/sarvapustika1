@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-02T18:41:01.215399+00:00",
+  "generatedAt": "2026-12-03T04:11:35.575083+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -699,6 +699,16 @@ window.RAYA_INDEX = {
       "size": 817659,
       "updatedAt": "2026-11-30T21:43:13+05:45",
       "uploadedAt": "2026-11-30T21:43:13+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn145.20830815.बहुविवाह.आकठ.raya.jpeg",
+      "folder": "images",
+      "name": "dn145.20830815.बहुविवाह.आकठ.raya.jpeg",
+      "extension": "jpeg",
+      "size": 151693,
+      "updatedAt": "2026-12-03T09:56:15+05:45",
+      "uploadedAt": "2026-12-03T09:56:15+05:45",
       "remarks": ""
     },
     {
