@@ -36,3 +36,9 @@
 .catalogue-actions{flex-direction:row;align-items:center;gap:.5rem;margin-bottom:.25rem}
 .catalogue-actions .open-link{min-width:0;overflow-wrap:anywhere}
 .catalogue-actions .download-link{justify-content:center;min-width:28px;min-height:28px}
+
+.catalogue-thumbs{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.catalogue-thumb{position:relative;display:grid;place-items:center;width:76px;height:84px;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--muted);font-size:.7rem}
+.catalogue-thumb img,.catalogue-thumb video{width:100%;height:100%;min-height:0;object-fit:contain}
+.catalogue-thumb iframe{position:absolute;top:0;left:0;width:608px;height:672px;border:0;transform:scale(.125);transform-origin:top left;pointer-events:none}
+.catalogue-thumb .thumb-text{align-self:start;width:100%;padding:5px;font:8px/1.35 system-ui;white-space:pre-wrap;overflow-wrap:anywhere}
