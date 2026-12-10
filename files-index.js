@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-06T15:22:06.376960+00:00",
+  "generatedAt": "2026-12-10T08:36:26.237080+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1179,6 +1179,26 @@ window.RAYA_INDEX = {
       "size": 4175331,
       "updatedAt": "2026-12-02T18:03:48+05:45",
       "uploadedAt": "2026-12-02T18:03:48+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn130.20830802.शरीर बन्धक.fullfaishala.docx",
+      "folder": "pdf",
+      "name": "dn130.20830802.शरीर बन्धक.fullfaishala.docx",
+      "extension": "docx",
+      "size": 48160,
+      "updatedAt": "2026-12-10T14:21:03+05:45",
+      "uploadedAt": "2026-12-10T14:21:03+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn130.20830802.शरीर बन्धक.fullfaishala.pdf",
+      "folder": "pdf",
+      "name": "dn130.20830802.शरीर बन्धक.fullfaishala.pdf",
+      "extension": "pdf",
+      "size": 938618,
+      "updatedAt": "2026-12-10T14:21:03+05:45",
+      "uploadedAt": "2026-12-10T14:21:03+05:45",
       "remarks": ""
     },
     {
