@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-10T08:36:26.237080+00:00",
+  "generatedAt": "2026-12-10T08:52:12.871907+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1199,6 +1199,16 @@ window.RAYA_INDEX = {
       "size": 938618,
       "updatedAt": "2026-12-10T14:21:03+05:45",
       "uploadedAt": "2026-12-10T14:21:03+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn130.20830802.शरीरबन्धक.दानपु.scan.fullfaishala.pdf",
+      "folder": "pdf",
+      "name": "dn130.20830802.शरीरबन्धक.दानपु.scan.fullfaishala.pdf",
+      "extension": "pdf",
+      "size": 6588692,
+      "updatedAt": "2026-12-10T14:36:52+05:45",
+      "uploadedAt": "2026-12-10T14:36:52+05:45",
       "remarks": ""
     },
     {
