@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-16T03:42:11.929835+00:00",
+  "generatedAt": "2026-12-16T17:21:48.915666+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1222,6 +1222,26 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn150.20830821.बैकिङ कसूर.मिलापत्र.rayakitab.jpg",
+      "folder": "pdf",
+      "name": "dn150.20830821.बैकिङ कसूर.मिलापत्र.rayakitab.jpg",
+      "extension": "jpg",
+      "size": 501649,
+      "updatedAt": "2026-12-16T23:06:25+05:45",
+      "uploadedAt": "2026-12-16T23:06:25+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn151.20830821.सम्बन्धविच्छेद.सवि. मिलापत्र.rayakitab.jpg",
+      "folder": "pdf",
+      "name": "dn151.20830821.सम्बन्धविच्छेद.सवि. मिलापत्र.rayakitab.jpg",
+      "extension": "jpg",
+      "size": 432674,
+      "updatedAt": "2026-12-16T23:06:25+05:45",
+      "uploadedAt": "2026-12-16T23:06:25+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn152.dn153.20830821.20830825.कीर्ते.व्यक्तिवादी.दापु.raya.pdf",
       "folder": "pdf",
       "name": "dn152.dn153.20830821.20830825.कीर्ते.व्यक्तिवादी.दापु.raya.pdf",
@@ -1252,6 +1272,16 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn163.20830823.लेनदेन.दापु.cover.jpg",
+      "folder": "pdf",
+      "name": "dn163.20830823.लेनदेन.दापु.cover.jpg",
+      "extension": "jpg",
+      "size": 745220,
+      "updatedAt": "2026-12-16T23:06:25+05:45",
+      "uploadedAt": "2026-12-16T23:06:25+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn164.20830825.डिसमिस फैसला.डाक लिलाम बदर.pdf",
       "folder": "pdf",
       "name": "dn164.20830825.डिसमिस फैसला.डाक लिलाम बदर.pdf",
@@ -1259,6 +1289,46 @@ window.RAYA_INDEX = {
       "size": 2652837,
       "updatedAt": "2026-12-16T09:25:48+05:45",
       "uploadedAt": "2026-12-16T09:25:48+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn165.20830825.डिसमिस.देवानी.fullfaishala.pdf",
+      "folder": "pdf",
+      "name": "dn165.20830825.डिसमिस.देवानी.fullfaishala.pdf",
+      "extension": "pdf",
+      "size": 844703,
+      "updatedAt": "2026-12-16T09:27:05+05:45",
+      "uploadedAt": "2026-12-16T09:27:05+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn166.20830825.खारेजी.तागु.चेकअनादर.व्यक्तिवादीफौजदारी.fullfaishala.pdf",
+      "folder": "pdf",
+      "name": "dn166.20830825.खारेजी.तागु.चेकअनादर.व्यक्तिवादीफौजदारी.fullfaishala.pdf",
+      "extension": "pdf",
+      "size": 914694,
+      "updatedAt": "2026-12-16T09:27:05+05:45",
+      "uploadedAt": "2026-12-16T09:27:05+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn167.20830825.खारेजी.तागु.चेकअनादर.व्यक्तिवादीफौजदारी.fullfaishala.pdf",
+      "folder": "pdf",
+      "name": "dn167.20830825.खारेजी.तागु.चेकअनादर.व्यक्तिवादीफौजदारी.fullfaishala.pdf",
+      "extension": "pdf",
+      "size": 743072,
+      "updatedAt": "2026-12-16T09:27:05+05:45",
+      "uploadedAt": "2026-12-16T09:27:05+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn168.20830825.खारेजी.तागु.चेकअनादर.व्यक्तिवादीफौजदारी.fullfaishala.pdf",
+      "folder": "pdf",
+      "name": "dn168.20830825.खारेजी.तागु.चेकअनादर.व्यक्तिवादीफौजदारी.fullfaishala.pdf",
+      "extension": "pdf",
+      "size": 795468,
+      "updatedAt": "2026-12-16T09:27:05+05:45",
+      "uploadedAt": "2026-12-16T09:27:05+05:45",
       "remarks": ""
     },
     {
