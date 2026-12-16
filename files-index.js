@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-10T08:52:12.871907+00:00",
+  "generatedAt": "2026-12-16T03:41:08.866208+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1209,6 +1209,26 @@ window.RAYA_INDEX = {
       "size": 6588692,
       "updatedAt": "2026-12-10T14:36:52+05:45",
       "uploadedAt": "2026-12-10T14:36:52+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn148.dn149.20830818.raya.pdf",
+      "folder": "pdf",
+      "name": "dn148.dn149.20830818.raya.pdf",
+      "extension": "pdf",
+      "size": 952540,
+      "updatedAt": "2026-12-16T09:25:48+05:45",
+      "uploadedAt": "2026-12-16T09:25:48+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn164.20830825.डिसमिस फैसला.डाक लिलाम बदर.pdf",
+      "folder": "pdf",
+      "name": "dn164.20830825.डिसमिस फैसला.डाक लिलाम बदर.pdf",
+      "extension": "pdf",
+      "size": 2652837,
+      "updatedAt": "2026-12-16T09:25:48+05:45",
+      "uploadedAt": "2026-12-16T09:25:48+05:45",
       "remarks": ""
     },
     {
