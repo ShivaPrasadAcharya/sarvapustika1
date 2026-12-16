@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-16T03:41:08.866208+00:00",
+  "generatedAt": "2026-12-16T03:42:11.929835+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1219,6 +1219,36 @@ window.RAYA_INDEX = {
       "size": 952540,
       "updatedAt": "2026-12-16T09:25:48+05:45",
       "uploadedAt": "2026-12-16T09:25:48+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn152.dn153.20830821.20830825.कीर्ते.व्यक्तिवादी.दापु.raya.pdf",
+      "folder": "pdf",
+      "name": "dn152.dn153.20830821.20830825.कीर्ते.व्यक्तिवादी.दापु.raya.pdf",
+      "extension": "pdf",
+      "size": 1034621,
+      "updatedAt": "2026-12-16T09:26:35+05:45",
+      "uploadedAt": "2026-12-16T09:26:35+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn154.dn155.dn156.dn157.dn158.20830821.raya.pdf",
+      "folder": "pdf",
+      "name": "dn154.dn155.dn156.dn157.dn158.20830821.raya.pdf",
+      "extension": "pdf",
+      "size": 1255567,
+      "updatedAt": "2026-12-16T09:26:35+05:45",
+      "uploadedAt": "2026-12-16T09:26:35+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn159.dn160.dn161.20830821.raya.pdf",
+      "folder": "pdf",
+      "name": "dn159.dn160.dn161.20830821.raya.pdf",
+      "extension": "pdf",
+      "size": 1021114,
+      "updatedAt": "2026-12-16T09:26:35+05:45",
+      "uploadedAt": "2026-12-16T09:26:35+05:45",
       "remarks": ""
     },
     {
