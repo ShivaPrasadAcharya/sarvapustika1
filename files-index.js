@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-16T17:21:48.915666+00:00",
+  "generatedAt": "2026-12-16T17:53:52.700936+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1272,6 +1272,16 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn162.dn163.20830823.dn164.20830825.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn162.dn163.20830823.dn164.20830825.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 1109903,
+      "updatedAt": "2026-12-16T23:38:28+05:45",
+      "uploadedAt": "2026-12-16T23:38:28+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn163.20830823.लेनदेन.दापु.cover.jpg",
       "folder": "pdf",
       "name": "dn163.20830823.लेनदेन.दापु.cover.jpg",
@@ -1302,6 +1312,16 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn165.dn166.dn167.dn168.20830825.डिसमिस.खारेजी.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn165.dn166.dn167.dn168.20830825.डिसमिस.खारेजी.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 1189489,
+      "updatedAt": "2026-12-16T23:38:28+05:45",
+      "uploadedAt": "2026-12-16T23:38:28+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn166.20830825.खारेजी.तागु.चेकअनादर.व्यक्तिवादीफौजदारी.fullfaishala.pdf",
       "folder": "pdf",
       "name": "dn166.20830825.खारेजी.तागु.चेकअनादर.व्यक्तिवादीफौजदारी.fullfaishala.pdf",
@@ -1329,6 +1349,36 @@ window.RAYA_INDEX = {
       "size": 795468,
       "updatedAt": "2026-12-16T09:27:05+05:45",
       "uploadedAt": "2026-12-16T09:27:05+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn169.20830829.dn170.dn171.20830901.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn169.20830829.dn170.dn171.20830901.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 1172426,
+      "updatedAt": "2026-12-16T23:38:28+05:45",
+      "uploadedAt": "2026-12-16T23:38:28+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn170.20830901.चेकअनादर.आंशिक दापु.cover.pdf",
+      "folder": "pdf",
+      "name": "dn170.20830901.चेकअनादर.आंशिक दापु.cover.pdf",
+      "extension": "pdf",
+      "size": 477167,
+      "updatedAt": "2026-12-16T23:38:28+05:45",
+      "uploadedAt": "2026-12-16T23:38:28+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn171.20830901.सवि.खारेज.cover.pdf",
+      "folder": "pdf",
+      "name": "dn171.20830901.सवि.खारेज.cover.pdf",
+      "extension": "pdf",
+      "size": 617287,
+      "updatedAt": "2026-12-16T23:38:28+05:45",
+      "uploadedAt": "2026-12-16T23:38:28+05:45",
       "remarks": ""
     },
     {
