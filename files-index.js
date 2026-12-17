@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-17T07:47:28.469724+00:00",
+  "generatedAt": "2026-12-17T14:38:07.478591+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1382,13 +1382,13 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
-      "path": "Files/pdf/dn171-20261217-.pdf",
+      "path": "Files/pdf/dn171.20830901.सवि.क्षेत्राधिकार अभाव.खारेज.क्षेत्राधिकार अभाव.fullfaishala.pdf",
       "folder": "pdf",
-      "name": "dn171-20261217-.pdf",
+      "name": "dn171.20830901.सवि.क्षेत्राधिकार अभाव.खारेज.क्षेत्राधिकार अभाव.fullfaishala.pdf",
       "extension": "pdf",
-      "size": 3911147,
-      "updatedAt": "2026-12-17T13:32:01+05:45",
-      "uploadedAt": "2026-12-17T13:32:01+05:45",
+      "size": 2,
+      "updatedAt": "2026-12-17T14:37:48Z",
+      "uploadedAt": "2026-12-17T14:37:48Z",
       "remarks": ""
     },
     {
