@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-17T14:38:07.478591+00:00",
+  "generatedAt": "2026-12-19T12:27:12.725655+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -832,16 +832,6 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
-      "path": "Files/pdf/dn03-05.20830420.raya.pdf",
-      "folder": "pdf",
-      "name": "dn03-05.20830420.raya.pdf",
-      "extension": "pdf",
-      "size": 5720195,
-      "updatedAt": "2026-11-28T11:35:43+05:45",
-      "uploadedAt": "2026-11-28T11:35:43+05:45",
-      "remarks": ""
-    },
-    {
       "path": "Files/pdf/dn03.20830213.42.चेकअनादर.दावीपुग्ने.pdf",
       "folder": "pdf",
       "name": "dn03.20830213.42.चेकअनादर.दावीपुग्ने.pdf",
@@ -849,6 +839,16 @@ window.RAYA_INDEX = {
       "size": 7047950,
       "updatedAt": "2026-11-28T11:47:56+05:45",
       "uploadedAt": "2026-11-28T11:47:56+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn03.dn04.dn05.20830420.raya.pdf",
+      "folder": "pdf",
+      "name": "dn03.dn04.dn05.20830420.raya.pdf",
+      "extension": "pdf",
+      "size": 2,
+      "updatedAt": "2026-12-19T18:11:49+05:45",
+      "uploadedAt": "2026-12-19T18:11:49+05:45",
       "remarks": ""
     },
     {
