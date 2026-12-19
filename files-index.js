@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-19T12:34:01.209081+00:00",
+  "generatedAt": "2026-12-19T12:51:35.066206+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -2139,6 +2139,16 @@ window.RAYA_INDEX = {
       "size": 3516063,
       "updatedAt": "2026-11-28T11:35:43+05:45",
       "uploadedAt": "2026-11-28T11:35:43+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn77.20830612.सम्बन्धविच्छेद.खारेज.क्षेत्राधिकारको अभाव.full faishala.pdf",
+      "folder": "pdf",
+      "name": "dn77.20830612.सम्बन्धविच्छेद.खारेज.क्षेत्राधिकारको अभाव.full faishala.pdf",
+      "extension": "pdf",
+      "size": 3311265,
+      "updatedAt": "2026-12-19T18:36:09+05:45",
+      "uploadedAt": "2026-12-19T18:36:09+05:45",
       "remarks": ""
     },
     {
