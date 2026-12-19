@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-19T12:27:12.725655+00:00",
+  "generatedAt": "2026-12-19T12:28:27.708280+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -892,16 +892,6 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
-      "path": "Files/pdf/dn07-08.2083.04.21.raya.pdf",
-      "folder": "pdf",
-      "name": "dn07-08.2083.04.21.raya.pdf",
-      "extension": "pdf",
-      "size": 5275717,
-      "updatedAt": "2026-11-28T11:35:43+05:45",
-      "uploadedAt": "2026-11-28T11:35:43+05:45",
-      "remarks": ""
-    },
-    {
       "path": "Files/pdf/dn07.20830225.सम्बन्ध बिच्छेद दावी नपुग्ने.pdf",
       "folder": "pdf",
       "name": "dn07.20830225.सम्बन्ध बिच्छेद दावी नपुग्ने.pdf",
@@ -909,6 +899,16 @@ window.RAYA_INDEX = {
       "size": 561024,
       "updatedAt": "2026-11-28T11:47:56+05:45",
       "uploadedAt": "2026-11-28T11:47:56+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn07.dn08.20830421.raya.pdf",
+      "folder": "pdf",
+      "name": "dn07.dn08.20830421.raya.pdf",
+      "extension": "pdf",
+      "size": 2,
+      "updatedAt": "2026-12-19T18:13:02+05:45",
+      "uploadedAt": "2026-12-19T18:13:02+05:45",
       "remarks": ""
     },
     {
