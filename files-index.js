@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-19T12:31:45.369057+00:00",
+  "generatedAt": "2026-12-19T12:32:50.327312+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1462,13 +1462,13 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
-      "path": "Files/pdf/dn37-38.20830502.raya.pdf",
+      "path": "Files/pdf/dn37.dn38.20830502.raya.pdf",
       "folder": "pdf",
-      "name": "dn37-38.20830502.raya.pdf",
+      "name": "dn37.dn38.20830502.raya.pdf",
       "extension": "pdf",
-      "size": 5101598,
-      "updatedAt": "2026-11-28T11:35:43+05:45",
-      "uploadedAt": "2026-11-28T11:35:43+05:45",
+      "size": 2,
+      "updatedAt": "2026-12-19T18:16:55+05:45",
+      "uploadedAt": "2026-12-19T18:16:55+05:45",
       "remarks": ""
     },
     {
