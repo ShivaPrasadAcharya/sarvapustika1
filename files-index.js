@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-26T16:59:21.380823+00:00",
+  "generatedAt": "2026-12-26T17:03:38.530656+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -232,13 +232,13 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
-      "path": "Files/images/dn109.20830622.chori.rayakitab.jpg",
+      "path": "Files/images/dn109.20830622.चोरी मोबाइल.rayakitab.jpg",
       "folder": "images",
-      "name": "dn109.20830622.chori.rayakitab.jpg",
+      "name": "dn109.20830622.चोरी मोबाइल.rayakitab.jpg",
       "extension": "jpg",
       "size": 894024,
-      "updatedAt": "2026-12-17T10:09:03+05:45",
-      "uploadedAt": "2026-12-17T10:09:03+05:45",
+      "updatedAt": "2026-12-26T22:48:08+05:45",
+      "uploadedAt": "2026-12-26T22:48:08+05:45",
       "remarks": ""
     },
     {
