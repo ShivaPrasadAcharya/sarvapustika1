@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-19T12:51:35.066206+00:00",
+  "generatedAt": "2026-12-26T11:03:33.646995+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -16,8 +16,8 @@ window.RAYA_INDEX = {
       "folder": "docs",
       "name": "abcourtwords.txt",
       "extension": "txt",
-      "size": 3968,
-      "updatedAt": "2026-12-06T21:06:43+05:45",
+      "size": 4272,
+      "updatedAt": "2026-12-26T16:48:04+05:45",
       "uploadedAt": "2026-11-25T01:59:39Z",
       "remarks": ""
     },
