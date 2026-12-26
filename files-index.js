@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-26T16:47:59.363181+00:00",
+  "generatedAt": "2026-12-26T16:59:21.380823+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -742,6 +742,16 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/images/dn90.चोरी उद्योग.मोटरसाइकल.20830620.raya.jpg",
+      "folder": "images",
+      "name": "dn90.चोरी उद्योग.मोटरसाइकल.20830620.raya.jpg",
+      "extension": "jpg",
+      "size": 904189,
+      "updatedAt": "2026-12-26T22:43:53+05:45",
+      "uploadedAt": "2026-12-26T22:43:53+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/images/dn91.20830620.rayakitab.jpg",
       "folder": "images",
       "name": "dn91.20830620.rayakitab.jpg",
@@ -749,6 +759,26 @@ window.RAYA_INDEX = {
       "size": 849126,
       "updatedAt": "2026-12-26T22:32:35+05:45",
       "uploadedAt": "2026-12-26T22:32:35+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn92.ज्यान मार्ने उद्योग.20830620.raya.jpg",
+      "folder": "images",
+      "name": "dn92.ज्यान मार्ने उद्योग.20830620.raya.jpg",
+      "extension": "jpg",
+      "size": 731934,
+      "updatedAt": "2026-12-26T22:43:53+05:45",
+      "uploadedAt": "2026-12-26T22:43:53+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn94.bankingoffence.cheque bounce.20830620.raya.jpg",
+      "folder": "images",
+      "name": "dn94.bankingoffence.cheque bounce.20830620.raya.jpg",
+      "extension": "jpg",
+      "size": 944418,
+      "updatedAt": "2026-12-26T22:43:53+05:45",
+      "uploadedAt": "2026-12-26T22:43:53+05:45",
       "remarks": ""
     },
     {
