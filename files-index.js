@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-27T07:47:05.668359+00:00",
+  "generatedAt": "2026-12-27T07:48:31.057846+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -862,13 +862,13 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
-      "path": "Files/pdf/dn01.20830212.बैकिङकसूर.चेकअनादर.दावीनपुग्ने.pdf",
+      "path": "Files/pdf/dn01.20830212.बैकिङकसूर.चेकअनादर.दावीनपुग्ने.fullfaishala.pdf",
       "folder": "pdf",
-      "name": "dn01.20830212.बैकिङकसूर.चेकअनादर.दावीनपुग्ने.pdf",
+      "name": "dn01.20830212.बैकिङकसूर.चेकअनादर.दावीनपुग्ने.fullfaishala.pdf",
       "extension": "pdf",
       "size": 670222,
-      "updatedAt": "2026-11-28T11:47:56+05:45",
-      "uploadedAt": "2026-11-28T11:47:56+05:45",
+      "updatedAt": "2026-12-27T07:47:44Z",
+      "uploadedAt": "2026-12-27T07:47:44Z",
       "remarks": ""
     },
     {
