@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-26T17:03:38.530656+00:00",
+  "generatedAt": "2026-12-27T04:24:15.928624+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -772,13 +772,13 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
-      "path": "Files/images/dn94.bankingoffence.cheque bounce.20830620.raya.jpg",
+      "path": "Files/images/dn94.bankingoffence.cheque bounce.दापु.20830620.raya.jpg",
       "folder": "images",
-      "name": "dn94.bankingoffence.cheque bounce.20830620.raya.jpg",
+      "name": "dn94.bankingoffence.cheque bounce.दापु.20830620.raya.jpg",
       "extension": "jpg",
       "size": 944418,
-      "updatedAt": "2026-12-26T22:43:53+05:45",
-      "uploadedAt": "2026-12-26T22:43:53+05:45",
+      "updatedAt": "2026-12-27T04:23:42Z",
+      "uploadedAt": "2026-12-27T04:23:42Z",
       "remarks": ""
     },
     {
