@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-29T05:06:03.437224+00:00",
+  "generatedAt": "2026-12-29T05:12:22.720053+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -769,6 +769,16 @@ window.RAYA_INDEX = {
       "size": 139402,
       "updatedAt": "2026-12-29T10:50:41+05:45",
       "uploadedAt": "2026-12-29T10:50:41+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn81.dn82.20830614.लिखतबदर.जालसाजी.खारेज.हकदैयाविहिन.rayakitab.jpeg",
+      "folder": "images",
+      "name": "dn81.dn82.20830614.लिखतबदर.जालसाजी.खारेज.हकदैयाविहिन.rayakitab.jpeg",
+      "extension": "jpeg",
+      "size": 148787,
+      "updatedAt": "2026-12-29T10:56:57+05:45",
+      "uploadedAt": "2026-12-29T10:56:57+05:45",
       "remarks": ""
     },
     {
