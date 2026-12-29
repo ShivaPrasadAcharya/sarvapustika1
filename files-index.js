@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-29T05:12:22.720053+00:00",
+  "generatedAt": "2026-12-29T05:39:06.259176+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -2282,6 +2282,16 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn83.20830614.राहदानीऐनअन्तरगतकोकसूर.दानपु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn83.20830614.राहदानीऐनअन्तरगतकोकसूर.दानपु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 390665,
+      "updatedAt": "2026-12-29T11:23:35+05:45",
+      "uploadedAt": "2026-12-29T11:23:35+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn84.20830614.cover.pdf",
       "folder": "pdf",
       "name": "dn84.20830614.cover.pdf",
@@ -2289,6 +2299,16 @@ window.RAYA_INDEX = {
       "size": 913784,
       "updatedAt": "2026-11-28T11:35:43+05:45",
       "uploadedAt": "2026-11-28T11:35:43+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn84.20830614.चेक अनादर.आदापु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn84.20830614.चेक अनादर.आदापु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 447622,
+      "updatedAt": "2026-12-29T11:23:35+05:45",
+      "uploadedAt": "2026-12-29T11:23:35+05:45",
       "remarks": ""
     },
     {
@@ -2302,6 +2322,16 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn85.20830614.जग्गा किचोला.सुरूसदर.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn85.20830614.जग्गा किचोला.सुरूसदर.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 196093,
+      "updatedAt": "2026-12-29T11:23:35+05:45",
+      "uploadedAt": "2026-12-29T11:23:35+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn86.20830615.cover.pdf",
       "folder": "pdf",
       "name": "dn86.20830615.cover.pdf",
@@ -2312,6 +2342,16 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn86.20830615.अभद्र व्यवहार.दापु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn86.20830615.अभद्र व्यवहार.दापु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 413762,
+      "updatedAt": "2026-12-29T11:23:35+05:45",
+      "uploadedAt": "2026-12-29T11:23:35+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn87.20830615.cover.pdf",
       "folder": "pdf",
       "name": "dn87.20830615.cover.pdf",
@@ -2319,6 +2359,16 @@ window.RAYA_INDEX = {
       "size": 5417980,
       "updatedAt": "2026-11-28T11:35:43+05:45",
       "uploadedAt": "2026-11-28T11:35:43+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn87.20830615.बैकिङ कसूर_चेक अनादर.दापु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn87.20830615.बैकिङ कसूर_चेक अनादर.दापु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 468756,
+      "updatedAt": "2026-12-29T11:23:35+05:45",
+      "uploadedAt": "2026-12-29T11:23:35+05:45",
       "remarks": ""
     },
     {
@@ -2352,6 +2402,16 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn90.20830620.चोरी उद्योग.मोटरसाइकल.दापु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn90.20830620.चोरी उद्योग.मोटरसाइकल.दापु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 477527,
+      "updatedAt": "2026-12-29T11:23:35+05:45",
+      "uploadedAt": "2026-12-29T11:23:35+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn91.20830620.cover.pdf",
       "folder": "pdf",
       "name": "dn91.20830620.cover.pdf",
@@ -2359,6 +2419,16 @@ window.RAYA_INDEX = {
       "size": 3578167,
       "updatedAt": "2026-11-28T11:35:43+05:45",
       "uploadedAt": "2026-11-28T11:35:43+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn91.20830620.चेकअनादर.आदापु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn91.20830620.चेकअनादर.आदापु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 364838,
+      "updatedAt": "2026-12-29T11:23:35+05:45",
+      "uploadedAt": "2026-12-29T11:23:35+05:45",
       "remarks": ""
     },
     {
@@ -2379,6 +2449,16 @@ window.RAYA_INDEX = {
       "size": 3555521,
       "updatedAt": "2026-11-28T11:35:43+05:45",
       "uploadedAt": "2026-11-28T11:35:43+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn93.20830620.ठगी र अपराधिक विश्वासघात.दानपु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn93.20830620.ठगी र अपराधिक विश्वासघात.दानपु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 301643,
+      "updatedAt": "2026-12-29T11:23:35+05:45",
+      "uploadedAt": "2026-12-29T11:23:35+05:45",
       "remarks": ""
     },
     {
