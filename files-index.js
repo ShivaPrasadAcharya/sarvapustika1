@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-29T05:39:06.259176+00:00",
+  "generatedAt": "2026-12-29T05:57:21.556459+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -1312,6 +1312,26 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn144.बैकिङ कसूर_चेक अनादर.दापु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn144.बैकिङ कसूर_चेक अनादर.दापु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 553201,
+      "updatedAt": "2026-12-29T11:41:52+05:45",
+      "uploadedAt": "2026-12-29T11:41:52+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn147.20830818.लेनदेन.खारेज.हदम्याद र क्षेत्राधिकार.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn147.20830818.लेनदेन.खारेज.हदम्याद र क्षेत्राधिकार.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 454823,
+      "updatedAt": "2026-12-29T11:41:52+05:45",
+      "uploadedAt": "2026-12-29T11:41:52+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn148.dn149.20830818.raya.pdf",
       "folder": "pdf",
       "name": "dn148.dn149.20830818.raya.pdf",
@@ -1392,6 +1412,16 @@ window.RAYA_INDEX = {
       "remarks": ""
     },
     {
+      "path": "Files/pdf/dn163.20830823.लेनदेन.दापु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn163.20830823.लेनदेन.दापु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 221483,
+      "updatedAt": "2026-12-29T11:41:52+05:45",
+      "uploadedAt": "2026-12-29T11:41:52+05:45",
+      "remarks": ""
+    },
+    {
       "path": "Files/pdf/dn164.20830825.डिसमिस फैसला.डाक लिलाम बदर.pdf",
       "folder": "pdf",
       "name": "dn164.20830825.डिसमिस फैसला.डाक लिलाम बदर.pdf",
@@ -1459,6 +1489,16 @@ window.RAYA_INDEX = {
       "size": 1172426,
       "updatedAt": "2026-12-16T23:38:28+05:45",
       "uploadedAt": "2026-12-16T23:38:28+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn170.20830901.चेक अनादर.आदापु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn170.20830901.चेक अनादर.आदापु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 375701,
+      "updatedAt": "2026-12-29T11:41:52+05:45",
+      "uploadedAt": "2026-12-29T11:41:52+05:45",
       "remarks": ""
     },
     {
