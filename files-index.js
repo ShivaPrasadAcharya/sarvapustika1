@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-29T04:35:35.101850+00:00",
+  "generatedAt": "2026-12-29T04:45:40.808844+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -749,6 +749,16 @@ window.RAYA_INDEX = {
       "size": 57426,
       "updatedAt": "2026-12-29T10:20:09+05:45",
       "uploadedAt": "2026-12-29T10:20:09+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn66.20830601.जक.दापु.rayakitab.jpeg",
+      "folder": "images",
+      "name": "dn66.20830601.जक.दापु.rayakitab.jpeg",
+      "extension": "jpeg",
+      "size": 173815,
+      "updatedAt": "2026-12-29T10:30:00+05:45",
+      "uploadedAt": "2026-12-29T10:30:00+05:45",
       "remarks": ""
     },
     {
