@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-28T05:28:48.627594+00:00",
+  "generatedAt": "2026-12-29T04:35:35.101850+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -739,6 +739,16 @@ window.RAYA_INDEX = {
       "size": 568184,
       "updatedAt": "2026-11-28T11:47:56+05:45",
       "uploadedAt": "2026-11-28T11:47:56+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn65.20830601.निषेधाज्ञा.खारेज.rayakitab.jpeg",
+      "folder": "images",
+      "name": "dn65.20830601.निषेधाज्ञा.खारेज.rayakitab.jpeg",
+      "extension": "jpeg",
+      "size": 57426,
+      "updatedAt": "2026-12-29T10:20:09+05:45",
+      "uploadedAt": "2026-12-29T10:20:09+05:45",
       "remarks": ""
     },
     {
