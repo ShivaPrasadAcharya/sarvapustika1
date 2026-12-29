@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-29T04:58:30.281389+00:00",
+  "generatedAt": "2026-12-29T05:06:03.437224+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -759,6 +759,16 @@ window.RAYA_INDEX = {
       "size": 173815,
       "updatedAt": "2026-12-29T10:30:00+05:45",
       "uploadedAt": "2026-12-29T10:30:00+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn80.20830614.अभद्रव्यवहार.दापु.rayakitab.jpeg",
+      "folder": "images",
+      "name": "dn80.20830614.अभद्रव्यवहार.दापु.rayakitab.jpeg",
+      "extension": "jpeg",
+      "size": 139402,
+      "updatedAt": "2026-12-29T10:50:41+05:45",
+      "uploadedAt": "2026-12-29T10:50:41+05:45",
       "remarks": ""
     },
     {
