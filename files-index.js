@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-29T04:47:35.562808+00:00",
+  "generatedAt": "2026-12-29T04:58:30.281389+00:00",
   "files": [
     {
       "path": "Files/docs/20830613.42.02.kha-1.docx",
@@ -2149,6 +2149,16 @@ window.RAYA_INDEX = {
       "size": 634347,
       "updatedAt": "2026-11-28T11:35:43+05:45",
       "uploadedAt": "2026-11-28T11:35:43+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/dn68.20830601.चेकअनादर.आदापु.rayakitab.pdf",
+      "folder": "pdf",
+      "name": "dn68.20830601.चेकअनादर.आदापु.rayakitab.pdf",
+      "extension": "pdf",
+      "size": 1071907,
+      "updatedAt": "2026-12-29T10:42:52+05:45",
+      "uploadedAt": "2026-12-29T10:42:52+05:45",
       "remarks": ""
     },
     {
